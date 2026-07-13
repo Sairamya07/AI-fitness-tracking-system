@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Fitness Tracker | Sign Up</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="auth-container signup-container">
+        <div class="auth-card glass-panel">
+            <div class="logo-area">
+                <div class="logo-icon">🏋️‍♂️</div>
+                <h1>Join AI Fitness</h1>
+            </div>
+            <h2>Create Account</h2>
+            <p class="subtitle">Start your personalized fitness tracking today</p>
+
+            {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+            {% for category, message in messages %}
+            <div class="alert alert-{{ category }}">{{ message }}</div>
+            {% endfor %}
+            {% endif %}
+            {% endwith %}
+
+            <form action="{{ url_for('signup') }}" method="POST" class="auth-form">
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                    </div>
+                    <div class="input-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="john@example.com">
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required
+                        pattern="^(?=.*[A-Z])(?=.*[!@#$%^&*(),.?&#34;:{}\\|&lt;&gt;]).{8,}$"
+                        title="Password must be at least 8 characters long, contain at least one uppercase letter, and one special character."
+                        placeholder="Create a strong password">
+                    <small style="color: rgba(255,255,255,0.6); font-size: 0.8rem; display: block; margin-top: 0.5rem;">
+                        Must be 8+ chars, have 1 uppercase & 1 special character.
+                    </small>
+                </div>
+
+                <div class="form-row three-cols">
+                    <div class="input-group">
+                        <label for="age">Age</label>
+                        <input type="number" id="age" name="age" required placeholder="Years">
+                    </div>
+                    <div class="input-group">
+                        <label for="weight">Weight (kg)</label>
+                        <input type="number" step="0.1" id="weight" name="weight" required placeholder="kg">
+                    </div>
+                    <div class="input-group">
+                        <label for="height">Height (cm)</label>
+                        <input type="number" step="0.1" id="height" name="height" required placeholder="cm">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="goal">Fitness Goal</label>
+                        <select id="goal" name="goal" required
+                            style="width: 100%; padding: 0.8rem; border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; background: rgba(0,0,0,0.2); color: white; font-family: inherit;">
+                            <option value="General Fitness">General Fitness</option>
+                            <option value="Muscle Gain">Muscle Gain</option>
+                            <option value="Weight Loss">Weight Loss</option>
+                            <option value="Endurance">Endurance</option>
+                            <option value="Weight Gain">Weight Gain</option>
+                            <option value="Mental Wellness / Stress Relief">Mental Wellness / Stress Relief</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="fitness_level">Fitness Level</label>
+                        <select id="fitness_level" name="fitness_level" required
+                            style="width: 100%; padding: 0.8rem; border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; background: rgba(0,0,0,0.2); color: white; font-family: inherit;">
+                            <option value="Beginner">Beginner</option>
+                            <option value="Intermediate">Intermediate</option>
+                            <option value="Advanced">Advanced</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block glow-effect">Sign Up</button>
+            </form>
+
+            <div class="auth-footer">
+                <p>Already have an account? <a href="{{ url_for('login') }}" class="text-gradient">Log in here</a></p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings | AI Fitness Tracker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .settings-card {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+
+<body class="dashboard-body">
+    <nav class="sidebar glass-panel">
+        <div class="sidebar-header">
+            <div class="logo-icon-small">🏋️‍♂️</div>
+            <h2>AI Fitness</h2>
+        </div>
+        <ul class="nav-links">
+            <li><a href="{{ url_for('dashboard') }}"><i class="fas fa-home"></i> Dashboard</a></li>
+            <li><a href="{{ url_for('history') }}"><i class="fas fa-history"></i> History</a></li>
+            <li class="active"><a href="{{ url_for('settings') }}"><i class="fas fa-cog"></i> Settings</a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <div class="user-info">
+                <div class="avatar">{{ name[0]|upper }}</div>
+                <span>{{ name }}</span>
+            </div>
+            <a href="{{ url_for('logout') }}" class="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <header class="dashboard-header text-center">
+            <h1>Account <span class="text-gradient">Settings</span></h1>
+            <p>Update your personal information and fitness goals.</p>
+        </header>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+        {% for category, message in messages %}
+        <div class="alert alert-{{ category }}" style="max-width: 600px; margin: 0 auto 1.5rem;">{{ message }}</div>
+        {% endfor %}
+        {% endif %}
+        {% endwith %}
+
+        <div class="card glass-panel form-card settings-card">
+            <h3><i class="fas fa-user-edit text-primary"></i> Edit Profile</h3>
+            <form action="{{ url_for('settings') }}" method="POST" class="auth-form mt-4">
+                <div class="form-grid">
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" id="email" name="email" value="{{ user.email }}" placeholder="Email" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <i class="fas fa-calendar-alt"></i>
+                        <input type="number" id="age" name="age" value="{{ user.age }}" placeholder="Age" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <i class="fas fa-weight"></i>
+                        <input type="number" step="0.1" id="weight" name="weight" value="{{ user.weight }}" placeholder="Weight (kg)" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <i class="fas fa-ruler-vertical"></i>
+                        <input type="number" step="0.1" id="height" name="height" value="{{ user.height }}" placeholder="Height (cm)" required>
+                    </div>
+                </div>
+                
+                <div class="form-group mt-3" style="text-align: left;">
+                    <label for="goal" style="display: block; margin-bottom: 0.5rem; color: var(--text-muted); font-size: 0.9rem;">Primary Fitness Goal</label>
+                    <select id="goal" name="goal" class="form-select" style="width: 100%; padding: 0.8rem; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: var(--border-radius); color: var(--text-color); font-family: 'Outfit', sans-serif;" required>
+                        <option value="Weight Loss" {% if user.goal == 'Weight Loss' %}selected{% endif %}>Weight Loss</option>
+                        <option value="Muscle Gain" {% if user.goal == 'Muscle Gain' %}selected{% endif %}>Muscle Gain</option>
+                        <option value="Endurance" {% if user.goal == 'Endurance' %}selected{% endif %}>Endurance</option>
+                        <option value="General Fitness" {% if user.goal == 'General Fitness' %}selected{% endif %}>General Fitness</option>
+                        <option value="Flexibility & Mobility" {% if user.goal == 'Flexibility & Mobility' %}selected{% endif %}>Flexibility & Mobility</option>
+                    </select>
+                </div>
+                
+                <div class="form-group mt-3 mb-4" style="text-align: left;">
+                    <label for="fitness_level" style="display: block; margin-bottom: 0.5rem; color: var(--text-muted); font-size: 0.9rem;">Current Fitness Level</label>
+                    <select id="fitness_level" name="fitness_level" class="form-select" style="width: 100%; padding: 0.8rem; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: var(--border-radius); color: var(--text-color); font-family: 'Outfit', sans-serif;" required>
+                        <option value="Beginner" {% if user.fitness_level == 'Beginner' %}selected{% endif %}>Beginner</option>
+                        <option value="Intermediate" {% if user.fitness_level == 'Intermediate' %}selected{% endif %}>Intermediate</option>
+                        <option value="Advanced" {% if user.fitness_level == 'Advanced' %}selected{% endif %}>Advanced</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="btn btn-primary btn-block glow-effect mt-4">
+                    <i class="fas fa-save"></i> Save Changes
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>

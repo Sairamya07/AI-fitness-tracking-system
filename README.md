@@ -23,9 +23,13 @@ Unlike traditional fitness calculators, this system leverages a **Large Language
 
 <div align="center">
 
-<img src="screenshots/photo1.png" width="30%"/>
-<img src="screenshots/photo2.png" width="30%"/>
-<img src="screenshots/photo3.png" width="30%"/>
+<img src="<img width="1855" height="866" alt="Screenshot 2026-08-07 150712" src="https://github.com/user-attachments/assets/27c13b2e-3670-4559-965d-1cc154595d7e" />
+" width="30%"/>
+<img src="<img width="1807" height="882" alt="Screenshot 2026-08-07 150753" src="https://github.com/user-attachments/assets/8008ea41-c666-4dea-994a-412b4f5c821e" />
+" />
+" width="30%"/>
+<img src="<img width="1842" height="876" alt="Screenshot 2026-08-07 150825" src="https://github.com/user-attachments/assets/927353ff-584b-4a7e-abcc-7fc51438945b" />
+" width="30%"/>
 
 </div>
 

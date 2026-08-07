@@ -1,18 +1,8 @@
-# 💪 AI Fitness Tracking Analysis System
-
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python)
-![Flask](https://img.shields.io/badge/Flask-Framework-black?logo=flask)
-![React](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?logo=postgresql)
-![Gemini AI](https://img.shields.io/badge/Gemini_AI-Powered-8E75B2?logo=google)
-![Tailwind](https://img.shields.io/badge/Tailwind-CSS-38B2AC?logo=tailwindcss)
-![License](https://img.shields.io/badge/License-MIT-green)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=AI%20Fitness%20Analysis%20System&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Intelligent%20AI-Based%20Fitness%20Assessment%20%26%20Workout%20Recommendation%20Platform&descAlignY=55&descSize=16" width="100%"/>
 
-### Intelligent AI-Powered Fitness Tracking & Personalized Workout Platform
-
-Track fitness, analyze health metrics, and receive AI-generated workout plans tailored to your unique profile.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=6C63FF&center=true&vCenter=true&width=650&lines=Analyze+your+fitness+profile+with+AI;Get+personalized+workout+plans;Track+BMI%2C+Calories+%26+Water+Intake" alt="Typing SVG" />
 
 </div>
 
@@ -20,298 +10,360 @@ Track fitness, analyze health metrics, and receive AI-generated workout plans ta
 
 # 📌 Overview
 
-The **AI Fitness Tracking Analysis System** is a comprehensive Full Stack AI-powered web application that helps users monitor, analyze, and improve their overall fitness and health.
+The **AI Fitness Analysis System** is a Full Stack AI-powered web application that provides personalized fitness analysis based on a user's health profile, body measurements, activity level, and fitness goals.
 
-The platform combines fitness tracking, personalized workout recommendations, AI assistance, analytics dashboards, and modern web technologies to deliver a complete digital fitness experience.
-
-Unlike traditional fitness apps, this system leverages **Google Gemini AI** to generate intelligent, personalized workout plans, nutrition guidance, and health insights based on each user's unique profile, goals, and progress.
+Unlike traditional fitness calculators, this system leverages a **Large Language Model (LLM)** to generate intelligent workout plans, health insights, calorie recommendations, and fitness improvement strategies tailored to each individual.
 
 ---
 
-# 🚀 Core Features
+# 🖼 Project Screenshots
 
-- 🔐 **Secure User Authentication** (JWT & Session-based)
-- 📊 **Interactive Fitness Dashboard** with real-time metrics
-- 🤖 **AI-Powered Workout Recommendations** (Gemini API)
--  **AI Fitness Chatbot** for personalized guidance
-- 📈 **Progress Analytics** with interactive charts (Recharts)
-- 🍽️ **Meal Image Recognition** (AI-powered nutrition detection)
-- ️ **Pose Detection** (MediaPipe for exercise form analysis)
--  **Workout History** tracking and performance analysis
-- 💧 **Daily Health Metrics** (Calories, Water, Sleep, Steps)
-- 📱 **Fully Responsive UI** with Dark Mode support
--  **Modern Design** (Tailwind CSS + Framer Motion)
+<!-- 🔁 Replace these 3 placeholder images with your own project screenshots.
+     Swap the src path with your actual image, e.g. "screenshots/dashboard.png" -->
+
+<div align="center">
+
+<img src="screenshots/photo1.png" width="30%"/>
+<img src="screenshots/photo2.png" width="30%"/>
+<img src="screenshots/photo3.png" width="30%"/>
+
+</div>
+
+---
+
+# 🚀 Features
+
+- 🔐 Secure User Authentication
+- 🤖 AI-Powered Fitness Analysis
+- 📏 BMI Calculation
+- 🔥 Daily Calorie Requirement Estimation
+- 🏋 Personalized Workout Recommendations
+- 💧 Daily Water Intake Suggestions
+- 🧘 Lifestyle & Recovery Recommendations
+- 📈 Fitness Progress Insights
+- ⚡ Fast AI-Based Recommendations
+- 📱 Fully Responsive User Interface
+- 🔄 REST API-Based Architecture
 
 ---
 
 # 🎯 Problem Statement
 
-Most fitness applications only record health data without providing personalized recommendations or intelligent insights.
+Many online fitness platforms provide generic workout routines that fail to consider individual differences.
 
-Users struggle with:
-- Generic workout plans that don't consider individual differences
-- Lack of real-time AI guidance
-- No personalized nutrition advice
-- Difficulty tracking progress effectively
-- Poor user experience and engagement
+Every person has unique characteristics such as:
 
-This project addresses these challenges by combining **Artificial Intelligence**, **data analytics**, and **modern web technologies** to create an intelligent fitness management platform.
+- Age
+- Gender
+- Height
+- Weight
+- BMI
+- Activity Level
+- Lifestyle
+- Fitness Goal
+
+Following a generalized fitness plan can lead to ineffective results and increase the risk of injury or burnout.
 
 ---
 
 # 💡 Solution
 
-The application provides:
+The application gathers user fitness information and sends it to an AI model for analysis.
 
-1. **Personalized AI Workout Plans** based on user profile (age, weight, height, goals, experience level)
-2. **Real-time AI Chatbot** for instant fitness queries and guidance
-3. **Interactive Analytics Dashboard** with visual progress tracking
-4. **AI Meal Recognition** to analyze food nutrition from images
-5. **Pose Detection** for exercise form correction and rep counting
-6. **Comprehensive Health Tracking** (calories, water, sleep, steps, BMI)
-7. **Workout History** with performance summaries and AI recommendations
+The AI generates personalized recommendations, including:
+
+- BMI Analysis
+- Daily Calorie Requirement
+- Personalized Workout Plan
+- Weekly Exercise Schedule
+- Water Intake Recommendation
+- Recovery Tips
+- Lifestyle Improvements
+- Fitness & Nutrition Suggestions
 
 ---
 
 # 🛠 Tech Stack
 
 ## Frontend
-- **React.js** - Component-based UI framework
-- **Tailwind CSS** - Utility-first styling
-- **Framer Motion** - Smooth animations
-- **Recharts** - Interactive data visualization
-- **React Router** - Client-side routing
-- **Axios** - HTTP requests
-- **React Icons** - Icon library
+- React.js
+- HTML5
+- CSS3
+- JavaScript
 
 ## Backend
-- **Python** - Programming language
-- **Flask** - Web framework
-- **Flask-RESTful** - REST API development
-- **Flask-JWT-Extended** - JWT authentication
-- **Flask-CORS** - Cross-origin resource sharing
-- **SQLAlchemy** - ORM for database operations
-
-## Database
-- **PostgreSQL** - Primary database (or SQLite for development)
+- Python
+- Flask
+- REST API
 
 ## Artificial Intelligence
-- **Google Gemini API** - LLM for workout & nutrition recommendations
-- **Prompt Engineering** - Custom AI prompt design
-- **MediaPipe** - Pose detection for exercise analysis
-- **OpenCV** - Computer vision for form correction
+- Large Language Model (LLM)
+- AI API Integration
 
-## Authentication
-- **JWT Tokens** - Secure authentication
-- **bcrypt** - Password hashing
-- **Google OAuth** (Optional) - Social login
+## Database
+- SQLite
 
-## Deployment
-- **Frontend**: Vercel / Netlify
-- **Backend**: Render / Railway
-- **Database**: PostgreSQL (Neon / Supabase)
+## Development Tools
+- Git
+- GitHub
+- VS Code
+- Postman
 
 ---
 
 # 🏗 System Architecture
-                User
+
+```text
+             User Profile
+
                   │
                   ▼
-        ┌─────────────────┐
-        │ React Frontend  │
-        │  (Tailwind CSS) │
-        └────────────────┘
-                 │
-                 ▼
-        ┌─────────────────┐
-        │  Flask REST API │
-        │   (JWT Auth)    │
-        ────────┬────────┘
-                 │
-    ┌────────────┼────────────
-    ▼            ▼            ▼
+
+       React Frontend Interface
+
+                  │
+                  ▼
+
+        Flask REST API Backend
+
+                  │
+                  ▼
+
+       AI Fitness Analysis Engine
+
+                  │
+                  ▼
+
+ Personalized Fitness Recommendations
+
+                  │
+                  ▼
+
+      Interactive React Dashboard
+```
 
 ---
 
 # 🔄 Project Workflow
 
 ### Step 1
-User registers/logs in with secure JWT authentication
+User creates an account or logs into the application.
 
 ⬇
 
 ### Step 2
-User completes profile setup (age, gender, height, weight, fitness goal, experience level)
+User enters:
+- Age
+- Gender
+- Height
+- Weight
+- Activity Level
+- Fitness Goal
 
 ⬇
 
 ### Step 3
-Dashboard displays current fitness metrics and statistics
+Frontend validates all user inputs.
 
 ⬇
 
 ### Step 4
-User requests AI workout plan or enters daily health metrics
+The Flask backend receives the fitness data.
 
-
+⬇
 
 ### Step 5
-Backend sends user profile + request to Google Gemini AI
+The backend constructs an AI prompt.
 
 ⬇
 
 ### Step 6
-Gemini generates personalized recommendations (workout, nutrition, tips)
+The prompt is sent to the Large Language Model.
 
-
+⬇
 
 ### Step 7
-Backend validates and stores AI response in database
+The AI analyzes the user's profile.
 
 ⬇
 
 ### Step 8
-Frontend displays results with interactive charts and animations
+The AI generates personalized fitness recommendations.
 
 ⬇
 
 ### Step 9
-User tracks progress, chats with AI assistant, and reviews workout history
+The frontend displays:
+- BMI Report
+- Daily Calories
+- Workout Plan
+- Water Intake
+- Recovery Tips
+- Health Suggestions
 
 ---
 
-# 📊 Database Schema
+# 📡 API Example
 
-## Users Table
-- id (Primary Key)
-- name, email, password (hashed)
-- age, gender, height, weight
-- fitness_goal, experience_level
-- created_at, updated_at
+## Analyze Fitness Profile
 
-## Workout Plans Table
-- id, user_id (Foreign Key)
-- workout_name, exercises (JSON)
-- duration, difficulty, calories_burned
-- created_at
+### Request
 
-## Chat History Table
-- id, user_id (Foreign Key)
-- user_message, ai_response
-- created_at
-
-## Fitness Metrics Table
-- id, user_id (Foreign Key)
-- date, steps, calories, water_intake
-- sleep_hours, workout_duration
-- weight, bmi
-
----
-
-# 📡 API Endpoints
-
-## Authentication
 ```http
-POST   /api/auth/register          - User registration
-POST   /api/auth/login             - User login
-POST   /api/auth/logout            - User logout
-GET    /api/auth/verify            - Verify JWT token
-POST   /api/auth/forgot-password   - Password reset
-GET    /api/profile                - Get user profile
-PUT    /api/profile                - Update profile
-POST   /api/analyze                - Analyze fitness metrics
-GET    /api/report                 - Get fitness report
-POST   /api/workout                - Log workout
-GET    /api/workout/history        - Get workout history
-POST   /api/workout/ai-recommend   - Get AI workout plan
-POST   /api/chat                   - Send message to AI
-GET    /api/chat/history           - Get chat history
-DELETE /api/chat/history           - Clear chat history
-DELETE /api/chat/:id               - Delete specific message
-GET    /api/dashboard/stats        - Get dashboard statistics
-GET    /api/analytics/progress     - Get progress analytics
-POST   /api/meal/recognize         - Analyze food image
+POST /analyze-fitness
+```
 
-AI-Fitness-Tracking-Analysis/
+### Request Body
+
+```json
+{
+  "age": 21,
+  "gender": "Female",
+  "height": 165,
+  "weight": 60,
+  "activity_level": "Moderate",
+  "goal": "Build Muscle"
+}
+```
+
+### Response
+
+```json
+{
+  "bmi": "22.0",
+  "calories": "2200 kcal",
+  "workout_plan": "Strength Training - 5 Days/Week",
+  "water": "3 Litres",
+  "fitness_tips": "Increase protein intake and maintain consistency."
+}
+```
+
+---
+
+# 📂 Project Structure
+
+```text
+AI-Fitness-Analysis-System/
+
 │
+
 ├── frontend/
-│   ├── public/
 │   ├── src/
-│   │   ├── components/
-│   │   │   ├── chatbot/
-│   │   │   │   ├── ChatWidget.jsx
-│   │   │   │   ├── ChatWindow.jsx
-│   │   │   │   ├── ChatMessage.jsx
-│   │   │   │   ── TypingIndicator.jsx
-│   │   │   ├── dashboard/
-│   │   │   │   ├── DashboardCards.jsx
-│   │   │   │   ── ProgressCharts.jsx
-│   │   │   ├── workout/
-│   │   │   │   ├── WorkoutPlan.jsx
-│   │   │   │   └── PoseDetection.jsx
-│   │   │   └── common/
-│   │   │       ├── Navbar.jsx
-│   │   │       └── Sidebar.jsx
-│   │   ├── pages/
-│   │   │   ├── Login.jsx
-│   │   │   ├── Signup.jsx
-│   │   │   ├── Dashboard.jsx
-│   │   │   ├── Profile.jsx
-│   │   │   ├── Analytics.jsx
-│   │   │   └── Settings.jsx
-│   │   ├── services/
-│   │   │   ├── api.js
-│   │   │   ├── authService.js
-│   │   │   └── chatService.js
-│   │   ├── hooks/
-│   │   │   ├── useAuth.js
-│   │   │   ── useChat.js
-│   │   ├── context/
-│   │   │   └── AuthContext.jsx
-│   │   ├── utils/
-│   │   │   └── helpers.js
-│   │   ├── App.jsx
-│   │   └── index.js
-│   ├── package.json
-│   └── tailwind.config.js
-│
-── backend/
-│   ├── app.py
-│   ├── config.py
-│   ├── requirements.txt
-│   ├── .env
-│   │
-│   ├── routes/
-│   │   ├── auth.py
-│   │   ├── user.py
-│   │   ├── workout.py
-│   │   ├── chatbot.py
-│   │   ├── analytics.py
-│   │   └── meal.py
-│   │
-│   ├── models/
-│   │   ├── user.py
-│   │   ├── workout.py
-│   │   ├── chat_history.py
-│   │   └── fitness_metrics.py
-│   │
-│   ├── services/
-│   │   ├── ai_service.py
-│   │   ├── auth_service.py
-│   │   └── pose_detection.py
-│   │
-│   ├── utils/
-│   │   ├── prompts.py
-│   │   └── validators.py
-│   │
-│   └── database/
-│       └── database.db
-│
-├── screenshots/
-│   ├── dashboard.png
-│   ├── workout-plan.png
-│   └── chatbot.png
-│
-├── README.md
-└── LICENSE
+│   ├── components/
+│   ├── pages/
+│   └── assets/
 
+│
+
+├── backend/
+│   ├── app.py
+│   ├── routes/
+│   ├── services/
+│   ├── models/
+│   └── requirements.txt
+
+│
+
+├── database/
+
+├── screenshots/
+
+├── README.md
+
+└── LICENSE
+```
+
+---
+
+# ⚙ Installation
+
+## Clone Repository
+
+```bash
+git clone https://github.com/yourusername/AI-Fitness-Analysis-System.git
+```
+
+## Backend Setup
+
+```bash
+cd backend
+
+python -m venv venv
+
+venv\Scripts\activate
+
+pip install -r requirements.txt
+
+python app.py
+```
+
+## Frontend Setup
+
+```bash
+cd frontend
+
+npm install
+
+npm start
+```
+
+---
+
+# 🚀 Future Enhancements
+
+- 📷 AI Pose Detection
+- 🎥 Real-Time Exercise Monitoring
+- 📊 Fitness Progress Dashboard
+- 📅 Weekly Workout Planner
+- 📄 Downloadable Fitness Reports (PDF)
+- ⌚ Smartwatch Integration
+- 🎤 Voice-Based Fitness Assistant
+- 🥗 AI Nutrition Recommendations
+- 🌍 Multi-Language Support
+- 📈 Advanced Analytics & Performance Tracking
+
+---
+
+# ⚠ Limitations
+
+- Requires an active internet connection.
+- Depends on AI API availability.
+- Recommendations are intended for fitness guidance and should not replace professional medical or fitness advice.
+
+---
+
+# 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a new feature branch
+3. Commit your changes
+4. Push your branch
+5. Submit a Pull Request
+
+---
+
+# 👩‍💻 Developer
+
+**Ramya Thangella**
+
+Final Year B.Tech (Artificial Intelligence & Machine Learning)
+
+Python Full Stack Developer | AI Enthusiast
+
+📧 Email: ramyathangella434@gmail.com
+
+🔗 LinkedIn: https://www.linkedin.com/in/ramyasritangella
+
+🐙 GitHub: https://github.com/Sairamya07
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=160&section=footer&text=Thank%20You%20for%20Visiting!&fontSize=28&fontColor=ffffff&animation=twinkling" width="100%"/>
+
+### ⭐ Star this Repository &nbsp;•&nbsp; 🍴 Fork it &nbsp;•&nbsp; 💡 Share your Feedback
+
+</div>

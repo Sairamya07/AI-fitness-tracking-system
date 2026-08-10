@@ -1,26 +1,15 @@
-<div align="center">
-<div align="center">
 
 <div align="center">
 
-# 💪 AI Fitness Analysis System
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=160&section=footer&text=AI%20Fitness%20Analysis%20System&fontSize=28&fontColor=ffffff&animation=twinkling" width="100%"/>
+
+</div>
 
 ### 🧠 Intelligent AI-Based Fitness Assessment & Personalized Workout Recommendation Platform
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00C4FF&center=true&vCenter=true&width=900&lines=AI-Powered+Fitness+Analysis;Personalized+Workout+Recommendations;BMI+%7C+Calories+%7C+Health+Insights;Built+with+React+%2B+Flask+%2B+LLMs" alt="Typing Animation" />
 
-![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
+<div align="center">Generate personalized fitness analysis using Artificial Intelligence based on a user's health profile, body measurements, lifestyle, activity level, and fitness goals.</div
 
-Generate personalized fitness analysis using Artificial Intelligence based on a user's health profile, body measurements, lifestyle, activity level, and fitness goals.
-
-</div>
-
----
-
-</div>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=AI%20Fitness%20Analysis%20System&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Intelligent%20AI-Based%20Fitness%20Assessment%20%26%20Workout%20Recommendation%20Platform&descAlignY=55&descSize=16" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=6C63FF&center=true&vCenter=true&width=650&lines=Analyze+your+fitness+profile+with+AI;Get+personalized+workout+plans;Track+BMI%2C+Calories+%26+Water+Intake" alt="Typing SVG" />
 
 </div>
 
@@ -40,10 +29,10 @@ Unlike traditional fitness calculators, this system leverages a **Large Language
 
 <div align="center">
 
-<img src="<img width="1855" height="866" alt="Screenshot 2026-08-07 150712" src="https://github.com/user-attachments/assets/27c13b2e-3670-4559-965d-1cc154595d7e" />
-<img src="<img width="1807" height="882" alt="Screenshot 2026-08-07 150753" src="https://github.com/user-attachments/assets/8008ea41-c666-4dea-994a-412b4f5c821e" />
-" />
-<img src="<img width="1842" height="876" alt="Screenshot 2026-08-07 150825" src="https://github.com/user-attachments/assets/927353ff-584b-4a7e-abcc-7fc51438945b" />
+<img width="1855" height="866" alt="Screenshot 2026-08-07 150712" src="https://github.com/user-attachments/assets/27c13b2e-3670-4559-965d-1cc154595d7e" />
+<img width="1807" height="882" alt="Screenshot 2026-08-07 150753" src="https://github.com/user-attachments/assets/8008ea41-c666-4dea-994a-412b4f5c821e" />
+
+<img width="1842" height="876" alt="Screenshot 2026-08-07 150825" src="https://github.com/user-attachments/assets/927353ff-584b-4a7e-abcc-7fc51438945b" />
 </div>
 
 ---
@@ -297,7 +286,7 @@ AI-Fitness-Analysis-System/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/AI-Fitness-Analysis-System.git
+git clone https://github.com/Sairamya07/AI-fitness-tracking-system
 ```
 
 ## Backend Setup
@@ -381,6 +370,6 @@ Python Full Stack Developer | AI Enthusiast
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=160&section=footer&text=Thank%20You%20for%20Visiting!&fontSize=28&fontColor=ffffff&animation=twinkling" width="100%"/>
 
-### ⭐ Star this Repository &nbsp;•&nbsp; 🍴 Fork it &nbsp;•&nbsp; 💡 Share your Feedback
+### ⭐  Star the Repository • 🍴 Fork the Project • 💡 Share Your Valuable Feedback
 
 </div>
